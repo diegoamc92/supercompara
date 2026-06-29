@@ -1,0 +1,120 @@
+:host {
+  all: initial;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.widget {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  min-width: 240px;
+  overflow: hidden;
+  font-size: 14px;
+  color: #1a202c;
+}
+
+.widget__header {
+  background: #2d3748;
+  color: #fff;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.widget__close {
+  background: none;
+  border: none;
+  color: #a0aec0;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  line-height: 1;
+}
+
+.widget__close:hover {
+  color: #fff;
+}
+
+.widget__rows {
+  padding: 8px 0;
+}
+
+.widget__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 14px;
+  gap: 12px;
+  transition: background 0.15s;
+}
+
+.widget__row:hover {
+  background: #f7fafc;
+}
+
+.widget__row--cheapest {
+  background: #f0fff4;
+  font-weight: 600;
+}
+
+.widget__row--source {
+  background: #ebf8ff;
+}
+
+.widget__row--error {
+  opacity: 0.5;
+}
+
+.widget__market {
+  color: #4a5568;
+  white-space: nowrap;
+}
+
+.widget__price {
+  font-weight: 600;
+  color: #2d3748;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.widget__price--na {
+  font-weight: 400;
+  color: #a0aec0;
+  font-size: 12px;
+}
+
+.widget__tag {
+  font-size: 10px;
+  font-weight: 500;
+  background: #bee3f8;
+  color: #2b6cb0;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.widget__footer {
+  padding: 6px 14px;
+  font-size: 11px;
+  color: #a0aec0;
+  border-top: 1px solid #edf2f7;
+}
+
+.widget--loading .widget__skeleton {
+  height: 32px;
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  margin: 6px 14px;
+  border-radius: 6px;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

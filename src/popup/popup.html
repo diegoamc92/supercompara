@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supercompara</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Supercompara</h1>
+    <p class="subtitle">Configuración</p>
+  </header>
+
+  <main>
+    <section>
+      <label for="commune">Comuna de despacho</label>
+      <select id="commune">
+        <option value="Santiago">Santiago</option>
+        <option value="Providencia">Providencia</option>
+        <option value="Las Condes">Las Condes</option>
+        <option value="Ñuñoa">Ñuñoa</option>
+        <option value="Maipú">Maipú</option>
+        <option value="La Florida">La Florida</option>
+        <option value="Puente Alto">Puente Alto</option>
+        <option value="Viña del Mar">Viña del Mar</option>
+        <option value="Concepción">Concepción</option>
+        <option value="Temuco">Temuco</option>
+      </select>
+    </section>
+
+    <section>
+      <label>Método de entrega</label>
+      <div class="delivery-grid">
+        <span>Jumbo</span>
+        <select id="delivery-jumbo">
+          <option value="delivery">Despacho</option>
+          <option value="pickup">Retiro tienda</option>
+        </select>
+        <span>Lider</span>
+        <select id="delivery-lider">
+          <option value="delivery">Despacho</option>
+          <option value="pickup">Retiro tienda</option>
+        </select>
+        <span>Tottus</span>
+        <select id="delivery-tottus">
+          <option value="delivery">Despacho</option>
+          <option value="pickup">Retiro tienda</option>
+        </select>
+      </div>
+    </section>
+
+    <button id="save">Guardar</button>
+    <p id="status" class="status"></p>
+  </main>
+
+  <script type="module" src="popup.ts"></script>
+</body>
+</html>
